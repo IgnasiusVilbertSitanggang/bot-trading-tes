@@ -1,0 +1,15 @@
+2026-11-28 14:50:30,329 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-28 14:50:30,549 - ERROR - [News LLM] Error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}
+2026-11-28 14:57:21,158 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-28 15:02:10,470 - WARNING - [Setup] Info leverage (bisa diabaikan jika sudah sesuai): binance requires "secret" credential
+2026-11-28 15:02:10,793 - INFO - Harga: 59802.10 | RSI: 47.13 | Supp: 59475.10 | Res: 60191.60 | Sentimen: NEUTRAL | Posisi: NONE
+2026-11-28 15:02:10,919 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-28 15:02:26,358 - INFO - Harga: 59790.10 | RSI: 46.43 | Supp: 59475.10 | Res: 60191.60 | Sentimen: NEUTRAL | Posisi: NONE
+2026-11-28 15:02:41,865 - INFO - Harga: 59790.10 | RSI: 46.43 | Supp: 59475.10 | Res: 60191.60 | Sentimen: NEUTRAL | Posisi: NONE
+2026-11-28 15:02:57,327 - INFO - Harga: 59774.10 | RSI: 45.54 | Supp: 59475.10 | Res: 60191.60 | Sentimen: NEUTRAL | Posisi: NONE
+2026-11-28 15:03:12,792 - INFO - Harga: 59772.90 | RSI: 45.47 | Supp: 59475.10 | Res: 60191.60 | Sentimen: NEUTRAL | Posisi: NONE
+2026-11-28 15:03:28,262 - INFO - Harga: 59772.10 | RSI: 45.43 | Supp: 59475.10 | Res: 60191.60 | Sentimen: NEUTRAL | Posisi: NONE
+2026-11-28 15:03:43,724 - INFO - Harga: 59772.00 | RSI: 45.42 | Supp: 59475.10 | Res: 60191.60 | Sentimen: NEUTRAL | Posisi: NONE
+2026-11-28 15:03:59,303 - INFO - Harga: 59770.50 | RSI: 45.34 | Supp: 59475.10 | Res: 60191.60 | Sentimen: NEUTRAL | Posisi: NONE
+2026-11-28 15:04:14,811 - INFO - Harga: 59768.60 | RSI: 45.23 | Supp: 59475.10 | Res: 60191.60 | Sentimen: NEUTRAL | Posisi: NONE
+2026-11-28 15:04:30,334 - INFO - Harga: 59765.20 | RSI: 45.05 | Supp: 59475.10 | Res: 60191.60 | Sentimen: NEUTRAL | Posisi: NONE
